@@ -1,6 +1,6 @@
 # Optional drivers for adapters/. Importing `adapters` needs none of these;
 # install only what your project talks to.
-pymongo>=4.6          # adapters.mongodb (bulk_write needs pymongo.operations)
+pymongo>=4.18.3       # adapters.mongodb (bulk_write needs pymongo.operations)
 redis>=5.0            # adapters.redis
 google-cloud-firestore>=2.14   # adapters.firestore (not required for generate_rules)
 
